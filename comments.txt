@@ -1,0 +1,5 @@
+BANKING_RT_DB - Main project database for real-time ingestion.
+RAW schema - Landing zone for unprocessed JSON data.
+CURATED schema - Cleaned and transformed data zone.
+json_format - File format for ingesting JSON data.
+banking_stage - Internal stage to store uploaded files.
