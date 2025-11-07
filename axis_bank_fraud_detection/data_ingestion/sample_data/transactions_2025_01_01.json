@@ -1,0 +1,262 @@
+[
+  {
+    "transaction_id": "TXN1001",
+    "customer_id": "CUST101",
+    "amount": 4633.1,
+    "transaction_type": "ONLINE_TRANSFER",
+    "merchant_name": "Paytm",
+    "transaction_status": "FAILED",
+    "transaction_timestamp": "2025-01-01T09:15:00Z",
+    "device_info": {
+      "channel": "ATM_MACHINE",
+      "os": "Windows"
+    }
+  },
+  {
+    "transaction_id": "TXN1002",
+    "customer_id": "CUST102",
+    "amount": 856.94,
+    "transaction_type": "UPI_PAYMENT",
+    "merchant_name": "Paytm",
+    "transaction_status": "PENDING",
+    "transaction_timestamp": "2025-01-01T09:30:00Z",
+    "device_info": {
+      "channel": "ATM_MACHINE",
+      "os": "iOS"
+    }
+  },
+  {
+    "transaction_id": "TXN1003",
+    "customer_id": "CUST103",
+    "amount": 159.4,
+    "transaction_type": "ONLINE_TRANSFER",
+    "merchant_name": "IRCTC",
+    "transaction_status": "PENDING",
+    "transaction_timestamp": "2025-01-01T09:45:00Z",
+    "device_info": {
+      "channel": "ATM_MACHINE",
+      "os": "N/A"
+    }
+  },
+  {
+    "transaction_id": "TXN1004",
+    "customer_id": "CUST104",
+    "amount": 404.28,
+    "transaction_type": "CARD_PAYMENT",
+    "merchant_name": "IRCTC",
+    "transaction_status": "FAILED",
+    "transaction_timestamp": "2025-01-01T10:00:00Z",
+    "device_info": {
+      "channel": "ATM_MACHINE",
+      "os": "Windows"
+    }
+  },
+  {
+    "transaction_id": "TXN1005",
+    "customer_id": "CUST105",
+    "amount": 2935.08,
+    "transaction_type": "UPI_PAYMENT",
+    "merchant_name": "Flipkart",
+    "transaction_status": "PENDING",
+    "transaction_timestamp": "2025-01-01T10:15:00Z",
+    "device_info": {
+      "channel": "WEB_PORTAL",
+      "os": "iOS"
+    }
+  },
+  {
+    "transaction_id": "TXN1006",
+    "customer_id": "CUST106",
+    "amount": 908.65,
+    "transaction_type": "UPI_PAYMENT",
+    "merchant_name": "Flipkart",
+    "transaction_status": "SUCCESS",
+    "transaction_timestamp": "2025-01-01T10:30:00Z",
+    "device_info": {
+      "channel": "MOBILE_APP",
+      "os": "N/A"
+    }
+  },
+  {
+    "transaction_id": "TXN1007",
+    "customer_id": "CUST107",
+    "amount": 3560.27,
+    "transaction_type": "UPI_PAYMENT",
+    "merchant_name": "Uber",
+    "transaction_status": "SUCCESS",
+    "transaction_timestamp": "2025-01-01T10:45:00Z",
+    "device_info": {
+      "channel": "MOBILE_APP",
+      "os": "iOS"
+    }
+  },
+  {
+    "transaction_id": "TXN1008",
+    "customer_id": "CUST108",
+    "amount": 2090.74,
+    "transaction_type": "ONLINE_TRANSFER",
+    "merchant_name": "Axis ATM Mumbai",
+    "transaction_status": "FAILED",
+    "transaction_timestamp": "2025-01-01T11:00:00Z",
+    "device_info": {
+      "channel": "MOBILE_APP",
+      "os": "iOS"
+    }
+  },
+  {
+    "transaction_id": "TXN1009",
+    "customer_id": "CUST109",
+    "amount": 4771.73,
+    "transaction_type": "CARD_PAYMENT",
+    "merchant_name": "Flipkart",
+    "transaction_status": "SUCCESS",
+    "transaction_timestamp": "2025-01-01T11:15:00Z",
+    "device_info": {
+      "channel": "WEB_PORTAL",
+      "os": "Android"
+    }
+  },
+  {
+    "transaction_id": "TXN1010",
+    "customer_id": "CUST110",
+    "amount": 1082.24,
+    "transaction_type": "UPI_PAYMENT",
+    "merchant_name": "Flipkart",
+    "transaction_status": "PENDING",
+    "transaction_timestamp": "2025-01-01T11:30:00Z",
+    "device_info": {
+      "channel": "MOBILE_APP",
+      "os": "Windows"
+    }
+  },
+  {
+    "transaction_id": "TXN1011",
+    "customer_id": "CUST111",
+    "amount": 3704.43,
+    "transaction_type": "ATM_WITHDRAWAL",
+    "merchant_name": "Axis ATM Mumbai",
+    "transaction_status": "FAILED",
+    "transaction_timestamp": "2025-01-01T11:45:00Z",
+    "device_info": {
+      "channel": "ATM_MACHINE",
+      "os": "Windows"
+    }
+  },
+  {
+    "transaction_id": "TXN1012",
+    "customer_id": "CUST112",
+    "amount": 2726.28,
+    "transaction_type": "BILL_PAYMENT",
+    "merchant_name": "Uber",
+    "transaction_status": "PENDING",
+    "transaction_timestamp": "2025-01-01T12:00:00Z",
+    "device_info": {
+      "channel": "WEB_PORTAL",
+      "os": "N/A"
+    }
+  },
+  {
+    "transaction_id": "TXN1013",
+    "customer_id": "CUST113",
+    "amount": 4238.6,
+    "transaction_type": "ATM_WITHDRAWAL",
+    "merchant_name": "Amazon",
+    "transaction_status": "PENDING",
+    "transaction_timestamp": "2025-01-01T12:15:00Z",
+    "device_info": {
+      "channel": "MOBILE_APP",
+      "os": "N/A"
+    }
+  },
+  {
+    "transaction_id": "TXN1014",
+    "customer_id": "CUST114",
+    "amount": 374.95,
+    "transaction_type": "ONLINE_TRANSFER",
+    "merchant_name": "Uber",
+    "transaction_status": "SUCCESS",
+    "transaction_timestamp": "2025-01-01T12:30:00Z",
+    "device_info": {
+      "channel": "ATM_MACHINE",
+      "os": "Android"
+    }
+  },
+  {
+    "transaction_id": "TXN1015",
+    "customer_id": "CUST115",
+    "amount": 3799.23,
+    "transaction_type": "CARD_PAYMENT",
+    "merchant_name": "Uber",
+    "transaction_status": "FAILED",
+    "transaction_timestamp": "2025-01-01T12:45:00Z",
+    "device_info": {
+      "channel": "MOBILE_APP",
+      "os": "N/A"
+    }
+  },
+  {
+    "transaction_id": "TXN1016",
+    "customer_id": "CUST116",
+    "amount": 4439.42,
+    "transaction_type": "CARD_PAYMENT",
+    "merchant_name": "Paytm",
+    "transaction_status": "SUCCESS",
+    "transaction_timestamp": "2025-01-01T13:00:00Z",
+    "device_info": {
+      "channel": "MOBILE_APP",
+      "os": "N/A"
+    }
+  },
+  {
+    "transaction_id": "TXN1017",
+    "customer_id": "CUST117",
+    "amount": 4630.11,
+    "transaction_type": "ONLINE_TRANSFER",
+    "merchant_name": "Amazon",
+    "transaction_status": "SUCCESS",
+    "transaction_timestamp": "2025-01-01T13:15:00Z",
+    "device_info": {
+      "channel": "WEB_PORTAL",
+      "os": "iOS"
+    }
+  },
+  {
+    "transaction_id": "TXN1018",
+    "customer_id": "CUST118",
+    "amount": 1563.63,
+    "transaction_type": "UPI_PAYMENT",
+    "merchant_name": "Uber",
+    "transaction_status": "FAILED",
+    "transaction_timestamp": "2025-01-01T13:30:00Z",
+    "device_info": {
+      "channel": "ATM_MACHINE",
+      "os": "Windows"
+    }
+  },
+  {
+    "transaction_id": "TXN1019",
+    "customer_id": "CUST119",
+    "amount": 3022.51,
+    "transaction_type": "ONLINE_TRANSFER",
+    "merchant_name": "Amazon",
+    "transaction_status": "FAILED",
+    "transaction_timestamp": "2025-01-01T13:45:00Z",
+    "device_info": {
+      "channel": "WEB_PORTAL",
+      "os": "Windows"
+    }
+  },
+  {
+    "transaction_id": "TXN1020",
+    "customer_id": "CUST120",
+    "amount": 992.15,
+    "transaction_type": "ONLINE_TRANSFER",
+    "merchant_name": "Paytm",
+    "transaction_status": "SUCCESS",
+    "transaction_timestamp": "2025-01-01T14:00:00Z",
+    "device_info": {
+      "channel": "MOBILE_APP",
+      "os": "iOS"
+    }
+  }
+]
